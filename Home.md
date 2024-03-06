@@ -97,7 +97,8 @@ Welcome to the hauskanomad wiki!
 ├── reportWebVitals.js
 └── setupTests.js
 ```
----
-Here are documented the Restful APIs and the MongoDB schema.
+
+**Links to documentation on the other parts of the project**
 * [API Documentation](https://github.com/Knockingfish/hauskanomad/wiki/API-Documentation)
 * [Schema Documentation](https://github.com/Knockingfish/hauskanomad/wiki/Database-Schema)
+* [Deployment](https://github.com/Knockingfish/hauskanomad/wiki/Deployment)
