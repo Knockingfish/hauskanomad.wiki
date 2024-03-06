@@ -98,6 +98,11 @@ Welcome to the hauskanomad wiki!
 └── setupTests.js
 ```
 
+**Miscellaneous**
+* There is no real goal for this project.
+* In accordance with externally mandated requirements, the project uses the MERN stack.
+  * One additional library; react-datepicker, is used to provide a uniform input element across different browsers for some components.
+
 **Links to documentation on the other parts of the project**
 * [API Documentation](https://github.com/Knockingfish/hauskanomad/wiki/API-Documentation)
 * [Schema Documentation](https://github.com/Knockingfish/hauskanomad/wiki/Database-Schema)
