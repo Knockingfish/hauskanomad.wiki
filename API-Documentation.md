@@ -5,3 +5,93 @@ This page contains documentation for the APIs in use in this project.
 * Where to find the start and endpoints in the project.
 
 ---
+
+## Register User
+- Endpoint: POST /auth/register
+- Description: Allows users to register by providing their email, password, and username.
+- Response: Returns a success message if registration is successful. If the user already exists, it returns an error message.
+
+**Request Body:**
+- email (String, required): User's email 
+- password (String, required): User's password.
+- username (String, required): User's desired username.  
+```
+curl -X POST \
+  http://localhost:5000/auth/register \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "email": "example@example.com",
+    "password": "password123",
+    "username": "exampleuser"
+}'
+```
+
+## Login User
+- Endpoint: POST /auth/login
+- Description: Allows users to log in by providing their email or username and password.
+- Response: Returns a success message along with the user object if login is successful. If the user doesn't exist or the password is incorrect, it returns an error message.
+
+**Request Body:**
+- email (String, optional): User's email address.
+- username (String, optional): User's username.
+- password (String, required): User's password.
+```
+curl -X POST \
+  http://localhost:5000/auth/login \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "email": "example@example.com",
+    "password": "password123"
+}'
+```
+
+## Subscribe to Newsletter
+- Endpoint: POST /auth/subscribe
+- Description: Allows users to subscribe to the newsletter by providing their email address.
+- Response: Returns a success message if subscription is successful. If an error occurs, it returns an error message.
+
+**Request Body:**
+- email (String, required): User's email address.
+```
+curl -X POST \
+  http://localhost:5000/auth/subscribe \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "email": "example@example.com"
+}'
+```
+
+## Verify Email
+- Endpoint: GET /auth/verify/:token
+- Description: Allows users to verify their email address using a verification token received via email.
+- Response: Redirects the user to a success page if verification is successful. If the token is invalid or expired, it returns an error message.
+
+**Path Parameters:**
+- token (String, required): Verification token sent via email.
+```
+curl -X GET \
+  http://localhost:5000/auth/verify/{token}
+
+```
+
+## Add Booking
+- Endpoint: POST /auth/book
+- Description: Allows users to add a booking by providing details such as start date, end date, number of guests, and number of rooms.
+- Response: Returns a success message along with the booking data if the booking is added successfully. If an error occurs, it returns an error message.
+
+**Request Body:**
+- startDate (Date, required): Start date of the booking.
+- endDate (Date, required): End date of the booking.
+- guests (Number, required): Number of guests.
+- rooms (Number, required): Number of rooms.
+```
+curl -X POST \
+  http://localhost:5000/auth/book \
+  -H 'Content-Type: application/json' \
+  -d '{
+    "startDate": "2024-03-10T00:00:00.000Z",
+    "endDate": "2024-03-15T00:00:00.000Z",
+    "guests": 2,
+    "rooms": 1
+}'
+```
