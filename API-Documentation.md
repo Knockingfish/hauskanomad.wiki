@@ -24,6 +24,7 @@ curl -X POST \
     "username": "exampleuser"
 }'
 ```
+* Passwords are salted and hashed prior to being sent to the database.
 
 ## Login User
 - Endpoint: POST /auth/login
@@ -71,6 +72,7 @@ curl -X POST \
 curl -X GET \
   http://localhost:5000/auth/verify/{token}
 ```
+* Email verification is achieved with a third party email service: https://outlook.live.com.
 
 ## Add Booking
 - Endpoint: POST /auth/book
