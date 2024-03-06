@@ -70,7 +70,6 @@ curl -X POST \
 ```
 curl -X GET \
   http://localhost:5000/auth/verify/{token}
-
 ```
 
 ## Add Booking
