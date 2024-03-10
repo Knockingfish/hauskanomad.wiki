@@ -106,7 +106,7 @@ There were a few notable goals held while developing this project. In no particu
 * Learn project management and collaborative development practices.
 * Learn, basically from nothing, backend and or full-stack development. The team however had prior experience with frontend development in particular.
 
-##### Links to documentation on the other parts of the project
+#### Links to documentation on the other parts of the project
 * [API Documentation](https://github.com/Knockingfish/hauskanomad/wiki/API-Documentation)
 * [Schema Documentation](https://github.com/Knockingfish/hauskanomad/wiki/Database-Schema)
 * [Deployment](https://github.com/Knockingfish/hauskanomad/wiki/Deployment)
