@@ -18,12 +18,13 @@ The addition of MongoDB allowed a smooth and relatively easy process of creating
 
 - **cors:** necessary to account for the front- and backend to communicate, being that they run on separate ports and are not generally one program.
 
-- **mongoose:** Acts as an Object Data Modeling (ODM) library for MongoDB, simplifying interactions with the database and providing schema-based validation.
+- **mongoose:** chosen as the standard MongoDB driver for javascript, and per the apparent recommendation by MongoDB Atlas.
 
-- **bcrypt:** Employed for hashing and salting passwords, enhancing security by securely storing user credentials.
+- **bcrypt:** employed for hashing and salting passwords, enhancing security by securely storing user credentials.
 
-- **express:** Used as the web application framework for Node.js, providing a robust set of features for building RESTful APIs and handling server-side logic.
+- **express:** used to provide (better) support for constructing RESTful APIs, as part of this fullstack project.
 
-- **UUID:** Implemented for generating universally unique identifiers, ensuring unique keys for database records and enhancing data integrity.
+- **UUID:** implemented for generating universally unique identifiers, ensuring unique keys for database records and enhancing data integrity.
 
-- **nodemailer:** Integrated for sending transactional emails such as booking confirmations or password reset instructions, enhancing communication with users.
+- **nodemailer:** integrated for sending transactional emails such as booking confirmations or password reset instructions, enhancing communication with users.
+	- Used with Microsoft outlook SMTP as this proved the most straightforward service to integrate.
