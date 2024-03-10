@@ -3,6 +3,7 @@ Welcome to the hauskanomad wiki!
 
 **Basic project structure:**
 - The component structure is relatively flat, with empty pages acting as containers to generally specific, occasionally general components.
+	* Some "pages" do contain logic, generally related to functionality requiring multiple components to work together.
 - The routing is achieved very simply in the App.js using react-dom-router.
 ```
 .
@@ -98,12 +99,15 @@ Welcome to the hauskanomad wiki!
 └── setupTests.js
 ```
 
-**Miscellaneous**
-* There is no real goal for this project.
-* In accordance with externally mandated requirements, the project uses the MERN stack.
-  * One additional library; react-datepicker, is used to provide a uniform input element across different browsers for some components.
+**Project Goal**
+
+There were a few notable goals held while developing this project. In no particular order, they are listed below:
+* Develop a functional (at some level) travel website.
+* Learn project management and collaborative development practices.
+* Learn, basically from nothing, backend and or full-stack development. The team however had prior experience with frontend development in particular.
 
 **Links to documentation on the other parts of the project**
 * [API Documentation](https://github.com/Knockingfish/hauskanomad/wiki/API-Documentation)
 * [Schema Documentation](https://github.com/Knockingfish/hauskanomad/wiki/Database-Schema)
 * [Deployment](https://github.com/Knockingfish/hauskanomad/wiki/Deployment)
+* [Technology Overview](https://github.com/Knockingfish/hauskanomad/wiki/Technology-Overview)
