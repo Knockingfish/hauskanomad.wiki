@@ -3,8 +3,10 @@ The MERN stack (MongoDB, Express.js, React.js, Node.js) has been chosen for our 
 
 The addition of MongoDB allowed a smooth and relatively easy process of creating a database, as compared to SQL databases which the team was more familiar at the start of development.
 
-### Libraries Used:
+### Technologies used:
 - **react:** chosen for the teams familiarity with this frontend framework. An ideal choice in a project for which the frontend was de-emphasized.
+
+- **vanilla CSS:** chosen on the premise that the entire team was familiar with vanilla CSS, but not necessarily with CSS frameworks.
 
 - **axios:** used for easy communication between our front- and backend.
   
@@ -14,7 +16,7 @@ The addition of MongoDB allowed a smooth and relatively easy process of creating
   
 - **react-scripts:** automated initialization of the frontend for testing. Likely unnecessary in hindsight.
 
-- **cors:** Utilized to handle Cross-Origin Resource Sharing (CORS) policies, allowing the frontend to securely communicate with the backend across different domains.
+- **cors:** necessary to account for the front- and backend to communicate, being that they run on separate ports and are not generally one program.
 
 - **mongoose:** Acts as an Object Data Modeling (ODM) library for MongoDB, simplifying interactions with the database and providing schema-based validation.
 
