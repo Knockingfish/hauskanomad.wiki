@@ -6,7 +6,7 @@ This page contains documentation for the APIs in use in this project.
 ---
 
 ## Register User
-- Endpoint: POST /auth/register
+- Endpoint: POST /api/register
 - Description: Allows users to register by providing their email, password, and username.
 - Response: Returns a success message if registration is successful. If the user already exists, it returns an error message.
 
@@ -16,7 +16,7 @@ This page contains documentation for the APIs in use in this project.
 - username (String, required): User's desired username.  
 ```
 curl -X POST \
-  http://localhost:5000/auth/register \
+  http://localhost:5000/api/register \
   -H 'Content-Type: application/json' \
   -d '{
     "email": "example@example.com",
@@ -27,7 +27,7 @@ curl -X POST \
 * Passwords are salted and hashed prior to being sent to the database.
 
 ## Login User
-- Endpoint: POST /auth/login
+- Endpoint: POST /api/login
 - Description: Allows users to log in by providing their email or username and password.
 - Response: Returns a success message along with the user object if login is successful. If the user doesn't exist or the password is incorrect, it returns an error message.
 
@@ -37,7 +37,7 @@ curl -X POST \
 - password (String, required): User's password.
 ```
 curl -X POST \
-  http://localhost:5000/auth/login \
+  http://localhost:5000/api/login \
   -H 'Content-Type: application/json' \
   -d '{
     "email": "example@example.com",
@@ -46,7 +46,7 @@ curl -X POST \
 ```
 
 ## Subscribe to Newsletter
-- Endpoint: POST /auth/subscribe
+- Endpoint: POST /api/subscribe
 - Description: Allows users to subscribe to the newsletter by providing their email address.
 - Response: Returns a success message if subscription is successful. If an error occurs, it returns an error message.
 
@@ -54,7 +54,7 @@ curl -X POST \
 - email (String, required): User's email address.
 ```
 curl -X POST \
-  http://localhost:5000/auth/subscribe \
+  http://localhost:5000/api/subscribe \
   -H 'Content-Type: application/json' \
   -d '{
     "email": "example@example.com"
@@ -62,7 +62,7 @@ curl -X POST \
 ```
 
 ## Verify Email
-- Endpoint: GET /auth/verify/:token
+- Endpoint: GET /api/verify/:token
 - Description: Allows users to verify their email address using a verification token received via email.
 - Response: Redirects the user to a success page if verification is successful. If the token is invalid or expired, it returns an error message.
 
@@ -75,7 +75,7 @@ curl -X GET \
 * Email verification is achieved with a third party email service: https://outlook.live.com.
 
 ## Add Booking
-- Endpoint: POST /auth/book
+- Endpoint: POST /api/bookings
 - Description: Allows users to add a booking by providing details such as start date, end date, number of guests, and number of rooms.
 - Response: Returns a success message along with the booking data if the booking is added successfully. If an error occurs, it returns an error message.
 
@@ -86,9 +86,10 @@ curl -X GET \
 - rooms (Number, required): Number of rooms.
 ```
 curl -X POST \
-  http://localhost:5000/auth/book \
+  http://localhost:5000/api/bookings \
   -H 'Content-Type: application/json' \
   -d '{
+    "destination": "Finland",
     "startDate": "2024-03-10T00:00:00.000Z",
     "endDate": "2024-03-15T00:00:00.000Z",
     "guests": 2,
