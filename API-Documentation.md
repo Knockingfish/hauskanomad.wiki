@@ -124,3 +124,19 @@ curl -X GET http://your-api-url/bookings
 ```
 curl -X DELETE http://your-api-url/bookings/booking123
 ```
+
+## Authentication Middleware
+- Description: Middleware function to authenticate incoming requests by validating JWT tokens.
+- Dependencies:
+  - `jsonwebtoken`: Used for token verification.
+  - `dotenv`: Used for loading environment variables.
+  - `User` model: Represents the user data model.
+- Environment Variables:
+  - `JWT_SECRET`: Secret key used for JWT token signing and verification.
+- Middleware Functionality:
+  - Extracts JWT token from the request header.
+  - Verifies the token using the JWT secret.
+  - Finds the corresponding user in the database based on the decoded token's user ID.
+  - Attaches the authenticated user object to the request object (`req.user`).
+  - Passes control to the next middleware function if authentication is successful.
+  - Responds with an error message if authentication fails.
