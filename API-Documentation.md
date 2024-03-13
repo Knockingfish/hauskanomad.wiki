@@ -70,7 +70,7 @@ curl -X POST \
 - token (String, required): Verification token sent via email.
 ```
 curl -X GET \
-  http://localhost:5000/auth/verify/{token}
+  http://localhost:5000/api/verify/{token}
 ```
 * Email verification is achieved with a third party email service: https://outlook.live.com.
 
