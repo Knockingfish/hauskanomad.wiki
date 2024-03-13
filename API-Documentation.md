@@ -75,24 +75,52 @@ curl -X GET \
 * Email verification is achieved with a third party email service: https://outlook.live.com.
 
 ## Add Booking
-- Endpoint: POST /api/bookings
-- Description: Allows users to add a booking by providing details such as start date, end date, number of guests, and number of rooms.
-- Response: Returns a success message along with the booking data if the booking is added successfully. If an error occurs, it returns an error message.
+- Endpoint: POST /bookings
+- Description: Adds a new booking.
+- Request Body:
+  - tourId (string, required): ID of the tour booked.
+  - userId (string, required): ID of the user making the booking.
+  - Any other required fields for the booking.
+- Response:
+  - Status: 200 OK on success, 500 Internal Server Error on failure.
+  - JSON Data:
+    - success (boolean): Indicates if the request was successful.
+    - message (string): Message indicating success or failure.
+    - data (object): Details of the saved booking.
 
-**Request Body:**
-- startDate (Date, required): Start date of the booking.
-- endDate (Date, required): End date of the booking.
-- guests (Number, required): Number of guests.
-- rooms (Number, required): Number of rooms.
 ```
 curl -X POST \
-  http://localhost:5000/api/bookings \
-  -H 'Content-Type: application/json' \
-  -d '{
-    "destination": "Finland",
-    "startDate": "2024-03-10T00:00:00.000Z",
-    "endDate": "2024-03-15T00:00:00.000Z",
-    "guests": 2,
-    "rooms": 1
-}'
+  -H "Content-Type: application/json" \
+  -d '{"tourId": "tour123", "userId": "user123", "date": "2024-03-13"}' \
+  http://your-api-url/bookings
+```
+  
+## Get Bookings
+- Endpoint: GET /bookings
+- Description: Fetches all bookings.
+- Response:
+  - Status: 200 OK on success, 500 Internal Server Error on failure.
+  - JSON Data:
+    - success (boolean): Indicates if the request was successful.
+    - message (string): Message indicating success or failure.
+    - data (array): Array of booking objects.
+
+```
+curl -X GET http://your-api-url/bookings
+```
+
+## Delete Booking
+- Endpoint: DELETE /bookings/:id
+- Description: Deletes a booking by ID.
+- Path Parameters:
+  - id (string): ID of the booking to be deleted.
+- Response:
+  - Status: 200 OK on success, 404 Not Found if the booking doesn't exist, 500 Internal Server Error on failure.
+  - JSON Data:
+    - success (boolean): Indicates if the request was successful.
+    - message (string): Message indicating success or failure.
+    - data (object): Details of the deleted booking.
+
+```
+curl -X DELETE http://your-api-url/bookings/booking123
 ```
