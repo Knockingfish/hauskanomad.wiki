@@ -3,7 +3,7 @@ Welcome to the hauskanomad wiki!
 
 #### Basic project structure
 - The component structure is relatively flat, with empty pages acting as containers to generally specific, occasionally general components.
-	* Some "pages" do contain logic, generally related to functionality requiring multiple components to work together.
+	* Some "pages" do contain logic, generally related to functionality requiring multiple components to work together. Very often in the form of prop objects.
 - The routing is achieved very simply in the App.js using react-dom-router.
 ```
 .
